@@ -1,9 +1,9 @@
 # Daily Standup
-* [x] Monday
-* [x] Tuesday
-* [x] Wednesday
-* [x] Thursday
-* [x] Friday
+* [ ] Monday
+* [ ] Tuesday
+* [ ] Wednesday
+* [ ] Thursday
+* [ ] Friday
 
 # Story Points
 - Converting Page to Component: 5.5

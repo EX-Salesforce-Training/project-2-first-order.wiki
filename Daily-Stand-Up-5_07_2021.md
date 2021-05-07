@@ -15,4 +15,5 @@
  
 # Alex Bruce:
 * Cert exam study
-* Group cert test
+* Completed Org retrieval from synergy and deployed to new org locally
+* Began Wirefram

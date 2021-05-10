@@ -11,7 +11,7 @@
 - Wireframe: 5
 
 # Velocity
-- 
+- 50
 
 # Retrospective
 * [x] Done

@@ -1,5 +1,5 @@
 # Daily Standup
-* [ ] Monday
+* [x] Monday
 * [ ] Tuesday
 * [ ] Wednesday
 * [ ] Thursday

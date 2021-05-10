@@ -7,9 +7,9 @@
 
 # Story Points
 - Converting Page to Component: 5.5
-- Aura Component:
-- Apex Controller:
-- JS Controller:
+- Aura Component: 5
+- Apex Controller: 5
+- JS Controller: 7
 
 # Velocity
 - 

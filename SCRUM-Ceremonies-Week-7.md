@@ -1,8 +1,8 @@
 # Daily Standup
 * [x] Monday
-* [ ] Tuesday
-* [ ] Wednesday
-* [ ] Thursday
+* [x] Tuesday
+* [x] Wednesday
+* [x] Thursday
 * [ ] Friday
 
 # Story Points

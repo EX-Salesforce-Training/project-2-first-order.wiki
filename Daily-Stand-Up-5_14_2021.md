@@ -1,7 +1,7 @@
 # Danny Tran:
-* Roadblock, fix child component not updating, solve with proper use of handler
+* Roadblock, child component not updating correctly, solve with proper use of handler
 * Designing reviews sorting.
-* Start to writing test for apex controller.
+* Start writing test for apex controller.
 
 # Jared Longnecker:
 * Declaratively implement rental record.

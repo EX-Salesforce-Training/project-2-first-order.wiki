@@ -3,7 +3,7 @@
 * [x] Tuesday
 * [x] Wednesday
 * [x] Thursday
-* [ ] Friday
+* [x] Friday
 
 # Story Points
 - Converting Page to Component: 5.5

@@ -1,5 +1,6 @@
 # Danny Tran:
-* 
+* Allow detail component to show if the item is rental.
+* Bug-fix experience interaction with the component.
 
 # Jared Longnecker:
 * Final touches on the master component.

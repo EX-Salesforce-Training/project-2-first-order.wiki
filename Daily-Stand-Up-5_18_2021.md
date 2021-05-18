@@ -7,7 +7,6 @@
 
 # Phong Nguyen:
 * Worked on adding rental functionality to the search bar.
-
  
 # Alex Bruce:
-* 
+* Work on the Apex controller to insert Store Product Line.
